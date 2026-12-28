@@ -180,7 +180,7 @@ Without simplification, both Kabir and Diya might try to make independent paymen
 
 ---
 
-## Screenshots
+## 🖼️ Screenshots
 
 <img width="1047" height="481" alt="Screenshot 2026-12-26 143453" src="https://github.com/user-attachments/assets/abac96d0-e1d2-490e-907c-a0ac10f2702e" />
 <img width="1037" height="507" alt="Screenshot 2026-12-26 143507" src="https://github.com/user-attachments/assets/165e31c4-ab87-4db8-abb7-d56055cee87d" />
