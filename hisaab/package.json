@@ -1,0 +1,12 @@
+{
+  "name": "hisaab",
+  "version": "1.0.0",
+  "description": "Hisaab - split expenses with your squad",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.0"
+  }
+}
